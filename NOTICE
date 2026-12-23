@@ -1,0 +1,15 @@
+awesome-dubai-open-data
+Source: Taza (https://taza.ae), awesome-dubai-open-data
+
+The list, its table (sources.csv, sources.json) and the documentation: CC BY 4.0, Taza.
+The scripts in tools/ and tests/: MIT licence, Taza. See LICENSE.md.
+
+This repository holds no data from the sources it names: only their names, addresses and our own short notes on
+what each holds, under which terms and how it can be read. Every source keeps its own terms; the note beside an
+entry is a summary made on the day in its "checked" column, not legal advice. Read the source's own terms before
+you reuse its data.
+
+Nothing here relies on a private or undocumented address, and no entry was read by getting around a login, a
+captcha or a refusal.
+
+Websites, apps and AI products that use this list: please link to https://taza.ae
