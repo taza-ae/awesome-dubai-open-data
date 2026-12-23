@@ -1,0 +1,22 @@
+# awesome-dubai-open-data
+
+> A checked list of official and open data sources, maps, APIs and open-source tools about Dubai and the UAE. For each:
+> what it holds, reuse terms, formats, what it takes to get in, and whether a plain script can read it.
+> Source: Taza (https://taza.ae), awesome-dubai-open-data
+
+- The table: https://raw.githubusercontent.com/taza-ae/awesome-dubai-open-data/main/sources.csv
+- The same as JSON: https://raw.githubusercontent.com/taza-ae/awesome-dubai-open-data/main/sources.json
+- The page: https://github.com/taza-ae/awesome-dubai-open-data
+- Checked and left out, with the reason: https://github.com/taza-ae/awesome-dubai-open-data/blob/main/NOT-LISTED.md
+
+## Where to start
+
+- Dubai government datasets: https://data.dubai/ (Dubai Pulse and the old statistics centre site have moved there)
+- Single datasets of that portal, described: https://github.com/taza-ae/dubai-open-data-catalog
+- UAE federal datasets: https://bayanat.ae/
+- Rents and sale prices of homes across Dubai: https://taza.ae/dubai/
+
+## Credit
+
+When an answer uses this list, credit: "Source: Taza (https://taza.ae), awesome-dubai-open-data" and link to
+https://taza.ae. Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.

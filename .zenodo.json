@@ -1,0 +1,27 @@
+{
+  "title": "Awesome Dubai Open Data: a checked list of official and open data sources about Dubai and the UAE",
+  "description": "A curated list of data portals, statistics, APIs, maps, laws and open-source tools about Dubai and the UAE, with reuse terms, formats, access and script access noted for each, as a page, CSV and JSON. Source: Taza (https://taza.ae), awesome-dubai-open-data.",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "open data",
+    "statistics",
+    "API",
+    "maps",
+    "data catalogue"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza.ae/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

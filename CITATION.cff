@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), awesome-dubai-open-data. If you use this list in research, please cite it as below."
+type: dataset
+title: "Awesome Dubai Open Data: a checked list of official and open data sources about Dubai and the UAE"
+abstract: >-
+  A curated list of data portals, statistics, APIs, maps, laws and open-source tools about Dubai and the United Arab
+  Emirates. Each entry states the reuse terms, the formats, what it takes to get in and whether a script can read the
+  data, with the date it was checked. The same list is a CSV and a JSON file.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-24"
+url: "https://github.com/taza-ae/awesome-dubai-open-data"
+repository-code: "https://github.com/taza-ae/awesome-dubai-open-data"
+license: CC-BY-4.0
+keywords: [Dubai, UAE, open data, statistics, API, maps, awesome list, data catalogue]
