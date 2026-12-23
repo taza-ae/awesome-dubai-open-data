@@ -2366,29 +2366,6 @@
   "ours": false
  },
  {
-  "name": "MCP-Dubai",
-  "url": "https://github.com/mahdi-salmanzade/MCP-Dubai",
-  "section": "Developer Documentation and Agent Tools",
-  "publisher": "Mahdi Salmanzade",
-  "kind": "tool",
-  "description": "Local MCP server with 120 tools: central bank exchange rates, prayer times, weather, holidays, data.dubai catalogue search, the RTA GTFS link, plus bundled reference packs on company setup, visas, tax and banking.",
-  "licence": "MIT",
-  "licence_url": "https://github.com/mahdi-salmanzade/MCP-Dubai/blob/main/LICENSE",
-  "formats": [
-   "Python package",
-   "MCP server"
-  ],
-  "access": "mixed",
-  "script": "partly",
-  "script_note": "Runs locally over stdio; 112 tools need no credentials.",
-  "languages": [
-   "en",
-   "ar"
-  ],
-  "checked": "2026-12-23",
-  "ours": false
- },
- {
   "name": "uaemcp (Open Emirates)",
   "url": "https://github.com/zadstack/uaemcp",
   "section": "Developer Documentation and Agent Tools",
@@ -2431,51 +2408,6 @@
   "languages": [
    "en",
    "ar"
-  ],
-  "checked": "2026-12-23",
-  "ours": false
- },
- {
-  "name": "Dubai Real Estate Sales Transactions",
-  "url": "https://huggingface.co/datasets/dubairealestatedata/dubai-real-estate-sales-transactions",
-  "section": "Community and Research Datasets",
-  "publisher": "Dubai Real Estate Data",
-  "kind": "dataset",
-  "description": "About 1.4 million registered Dubai property sale transactions from 2004 onwards, re-exported from the Dubai Land Department open data.",
-  "licence": "Dubai Open Data Licence",
-  "licence_url": "https://huggingface.co/datasets/dubairealestatedata/dubai-real-estate-sales-transactions",
-  "formats": [
-   "Parquet",
-   "CSV"
-  ],
-  "access": "nothing",
-  "script": "yes",
-  "script_note": "Files download from the Hugging Face hub without an account.",
-  "languages": [
-   "en",
-   "ar"
-  ],
-  "checked": "2026-12-23",
-  "ours": false
- },
- {
-  "name": "Dubai Real Estate, DLD open data, cleaned and aggregated",
-  "url": "https://huggingface.co/datasets/datadubai/dubai-real-estate-dld",
-  "section": "Community and Research Datasets",
-  "publisher": "Data Dubai",
-  "kind": "dataset",
-  "description": "Aggregated tables built from Dubai Land Department sales (2010 on), Ejari rents (2023 on) and the project register, refreshed weekly.",
-  "licence": "CC BY 4.0 (as declared)",
-  "licence_url": "https://huggingface.co/datasets/datadubai/dubai-real-estate-dld",
-  "formats": [
-   "CSV",
-   "Parquet"
-  ],
-  "access": "nothing",
-  "script": "yes",
-  "script_note": "Files download from the Hugging Face hub without an account.",
-  "languages": [
-   "en"
   ],
   "checked": "2026-12-23",
   "ours": false
@@ -2562,29 +2494,6 @@
   "access": "nothing",
   "script": "yes",
   "script_note": "Files are direct on raw.githubusercontent.com.",
-  "languages": [
-   "en"
-  ],
-  "checked": "2026-12-23",
-  "ours": false
- },
- {
-  "name": "PropIntel UAE",
-  "url": "https://github.com/zedanparol/propintel-uae",
-  "section": "Developer Documentation and Agent Tools",
-  "publisher": "zedanparol",
-  "kind": "tool",
-  "description": "Self-hosted dashboard for Dubai property analysis (comparables, yields, valuation, portfolio stress tests) that works on files you download yourself from data.dubai and other open sources; a sources page records licence and import date for each.",
-  "licence": "MIT",
-  "licence_url": "https://github.com/zedanparol/propintel-uae/blob/main/LICENSE",
-  "formats": [
-   "Docker",
-   "Python",
-   "web app"
-  ],
-  "access": "nothing",
-  "script": "yes",
-  "script_note": "Code is readable; it ships without property data.",
   "languages": [
    "en"
   ],
@@ -2755,27 +2664,6 @@
   "access": "nothing",
   "script": "yes",
   "script_note": "The doi.org link answers 200 to plain curl and 403 to the browser user agent string; record metadata and files are open on Zenodo without an account.",
-  "languages": [
-   "en"
-  ],
-  "checked": "2026-12-23",
-  "ours": false
- },
- {
-  "name": "Awesome Dubai Real Estate",
-  "url": "https://github.com/takeki-mifto/awesome-dubai-real-estate",
-  "section": "Related Lists",
-  "publisher": "takeki-mifto",
-  "kind": "list",
-  "description": "List of Dubai property resources: regulators, open data, listing portals, developers, brokerages, funds, mortgages, laws, reports and media.",
-  "licence": "CC0-1.0",
-  "licence_url": "https://github.com/takeki-mifto/awesome-dubai-real-estate/blob/main/LICENSE",
-  "formats": [
-   "Markdown"
-  ],
-  "access": "nothing",
-  "script": "yes",
-  "script_note": "README is direct on raw.githubusercontent.com.",
   "languages": [
    "en"
   ],

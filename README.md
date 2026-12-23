@@ -59,7 +59,7 @@ the files, but not the search). **Browser only** means the site refuses scripts,
 keeps the data behind a login or captcha. We never try to get around any of those, and nothing here relies on an
 undocumented address.
 
-169 entries, last checked on 2026-12-23. A scheduled job tests every address each week; a person re-reads the terms.
+164 entries, last checked on 2026-12-23. A scheduled job tests every address each week; a person re-reads the terms.
 
 ## Dubai Government Portals
 
@@ -257,9 +257,7 @@ Global layers that cover the UAE, with the tile or file that holds Dubai where t
 ## Developer Documentation and Agent Tools
 
 - [Dualkit](https://github.com/dualkit/dualkit) - Tools for products shipped in Arabic and English: agent skills, formatters for Gulf formats (phone numbers inside right-to-left text, Hijri dates, Arabic digits) and a page checker for bidirectional text bugs. MIT; npm package, agent skills; no sign-up; script-readable.
-- [MCP-Dubai](https://github.com/mahdi-salmanzade/MCP-Dubai) - Local MCP server with 120 tools: central bank exchange rates, prayer times, weather, holidays, data.dubai catalogue search, the RTA GTFS link, plus bundled reference packs on company setup, visas, tax and banking. MIT; Python package, MCP server; part needs an account; partly script-readable.
 - [mcp-einvoicing-ae](https://github.com/cmendezs/mcp-einvoicing-ae) - MCP server that builds, parses and validates UAE electronic invoices in the PINT AE (Peppol) format, enforcing the 5% standard VAT rate and UAE-specific fields such as the trade licence number. Apache-2.0; Python package, MCP server; no sign-up; script-readable.
-- [PropIntel UAE](https://github.com/zedanparol/propintel-uae) - Self-hosted dashboard for Dubai property analysis (comparables, yields, valuation, portfolio stress tests) that works on files you download yourself from data.dubai and other open sources; a sources page records licence and import date for each. MIT; Docker, Python, web app; no sign-up; script-readable.
 - [SuperUaePass](https://github.com/esamelzain/SuperUaePass) - A .NET library for the UAE PASS OAuth 2.0 sign-in flow, written against the official UAE PASS documentation. MIT; NuGet package; part needs an account; partly script-readable.
 - [UAE Design System](https://designsystem.gov.ae/) - Official design system for UAE federal government websites: components, blocks and patterns, including input patterns for local formats such as the Emirates ID. Version 4 ships as web components in the npm package @aegov/designsystem. MIT (npm package); web documentation, npm package; no sign-up; script-readable.
 - [UAE PASS developer documentation](https://docs.uaepass.ae/) - Integration guides for the national digital identity: authentication, digital signature and e-seal, data and document sharing, staging environment, test accounts, attribute list and design rules. No reuse terms stated; web documentation, Markdown; part needs an account; partly script-readable.
@@ -272,8 +270,6 @@ Copies and studies made by other people from the official sources. Check the dat
 - [A 5000 km2 ASTER alteration map of the Oman-UAE ophiolite crust: data archive](https://doi.org/10.5281/zenodo.6565961) - Remote-sensing rock alteration maps and supporting data for the ophiolite belt that runs through the northern UAE and Oman. CC BY 4.0; files on Zenodo; no sign-up; script-readable.
 - [Alyah: Emirati Dialect Benchmark](https://huggingface.co/datasets/tiiuae/alyah-emirati-benchmark) - Hand-built multiple-choice benchmark that tests language models on Emirati Arabic: vocabulary, expressions, culture. Falcon LLM Licence; Parquet; no sign-up; script-readable.
 - [Dataset: on the role of sea surface temperature in the 16 April 2024 rainstorm](https://doi.org/10.5281/zenodo.18240704) - Model data behind a study of the record rainfall that flooded Dubai and other emirates on 16 April 2024. CC BY 4.0; files on Zenodo; no sign-up; script-readable.
-- [Dubai Real Estate, DLD open data, cleaned and aggregated](https://huggingface.co/datasets/datadubai/dubai-real-estate-dld) - Aggregated tables built from Dubai Land Department sales (2010 on), Ejari rents (2023 on) and the project register, refreshed weekly. CC BY 4.0 (as declared); CSV, Parquet; no sign-up; script-readable.
-- [Dubai Real Estate Sales Transactions](https://huggingface.co/datasets/dubairealestatedata/dubai-real-estate-sales-transactions) - About 1.4 million registered Dubai property sale transactions from 2004 onwards, re-exported from the Dubai Land Department open data. Dubai Open Data Licence; Parquet, CSV; no sign-up; script-readable.
 - [Infrastructure Climate Resilience Assessment Data Starter Kit for United Arab Emirates](https://doi.org/10.5281/zenodo.16539701) - Country package of open infrastructure and hazard layers cut to the UAE for climate risk screening. CC BY-SA 4.0; files on Zenodo; no sign-up; script-readable.
 - [National Checklists: United Arab Emirates Species List](https://doi.org/10.5281/zenodo.14836387) - Species checklist for the UAE compiled by the Encyclopedia of Life. CC0; files on Zenodo; no sign-up; script-readable.
 - [Nighttime road occupancy dataset for AI-based smart street lighting in Abu Dhabi](https://doi.org/10.5281/zenodo.18299837) - Road occupancy observations at night collected for street lighting control research in Abu Dhabi. CC BY 4.0; files on Zenodo; no sign-up; script-readable.
@@ -307,7 +303,6 @@ Our own open data and tools about Dubai, each built from the official sources ab
 Lists that cover neighbouring subjects.
 
 - [Awesome Arabic](https://github.com/01walid/awesome-arabic) - List of resources for Arabic in software: right-to-left CSS, text rendering, fonts, natural language processing, dictionaries and data. No licence file found at the usual paths; Markdown; no sign-up; script-readable.
-- [Awesome Dubai Real Estate](https://github.com/takeki-mifto/awesome-dubai-real-estate) - List of Dubai property resources: regulators, open data, listing portals, developers, brokerages, funds, mortgages, laws, reports and media. CC0-1.0; Markdown; no sign-up; script-readable.
 - [Awesome GIS](https://github.com/sshuair/awesome-gis) - List of GIS software, libraries, data sources and learning material, grouped by type of tool. MIT; Markdown; no sign-up; script-readable.
 - [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets) - Long-running list of open datasets grouped by topic. MIT; reStructuredText; no sign-up; script-readable.
 - [Awesome (sindresorhus/awesome)](https://github.com/sindresorhus/awesome) - The index of curated lists on GitHub, with the rules a list must meet to be added and the lint tool that checks them. CC0-1.0; Markdown; no sign-up; script-readable.

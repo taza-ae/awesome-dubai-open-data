@@ -14,6 +14,7 @@ rules are few and strict.
 
 - Paid data with no free official tier, listing portals, brokerages, news sites, blogs and marketing pages.
 - Scrapers of private websites, and anything built on personal data.
+- Tools that analyse or value property and listings sites: the list is about sources, not commercial analysis.
 - Undocumented or private endpoints, even if they happen to answer.
 - Dead projects, empty repositories, and copies of official data that hide where the data came from.
 - Your own project is welcome if it fits the rules above; say that it is yours in the pull request.
