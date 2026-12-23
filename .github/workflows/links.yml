@@ -1,0 +1,41 @@
+# Every Monday: opens every address in the list. Addresses that are gone (404, 410, a host name that no longer
+# resolves) are put into one GitHub issue for a person to fix. Sites that merely refuse scripts or servers abroad are
+# not reported: many official UAE sites do, and it says nothing about the page. Nothing is changed automatically.
+name: link check
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "data/entries.json"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check every address
+        id: check
+        run: python3 tools/check_links.py --only gone --report report.md
+        continue-on-error: ${{ github.event_name != 'pull_request' }}
+      - name: Open or update the issue
+        if: steps.check.outcome == 'failure' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Link check: addresses that are gone"
+          num=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file report.md
+          else
+            gh issue create --title "$title" --body-file report.md
+          fi
