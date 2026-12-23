@@ -1,0 +1,41 @@
+name: Suggest a source
+description: An official dataset, portal, API, map or open-source tool about Dubai or the UAE that the list lacks.
+title: "[add] "
+labels: ["new entry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please read CONTRIBUTING.md first: the list takes open and official sources, not paid data,
+        listing portals or scrapers. Do not post personal details here; issues are public.
+  - type: input
+    id: url
+    attributes:
+      label: Address
+      description: The page a reader should land on.
+    validations:
+      required: true
+  - type: input
+    id: publisher
+    attributes:
+      label: Who publishes it
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is in it
+      description: Coverage, years, formats, and what it takes to get the data (nothing, an account, a key).
+    validations:
+      required: true
+  - type: input
+    id: licence
+    attributes:
+      label: Reuse terms
+      description: The licence or terms and the page that states them, if you found one.
+  - type: checkboxes
+    id: mine
+    attributes:
+      label: Is it yours?
+      options:
+        - label: I made or maintain this source

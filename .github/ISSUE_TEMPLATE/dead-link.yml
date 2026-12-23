@@ -1,0 +1,19 @@
+name: A link is dead or a source changed
+description: The address moved, the data went behind a login, the licence changed, or the page no longer holds what the entry says.
+title: "[fix] "
+labels: ["fix"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: Its name in the list.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What changed
+      description: What you see now, the new address if you know it, and the day you looked.
+    validations:
+      required: true
