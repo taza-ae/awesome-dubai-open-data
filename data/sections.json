@@ -1,0 +1,75 @@
+[
+ {
+  "title": "Dubai Government Portals",
+  "intro": "Start here. Almost every Dubai government dataset now lives on one portal; single datasets of that portal are described in [dubai-open-data-catalog](https://github.com/taza-ae/dubai-open-data-catalog) and are not repeated in this list."
+ },
+ {
+  "title": "Population and Society"
+ },
+ {
+  "title": "Property, Housing and Planning",
+  "intro": "The land department's own pages allow personal, non-commercial use; the same registers on the city portal carry the Dubai Open Data Licence."
+ },
+ {
+  "title": "Transport and Roads",
+  "intro": "No official live timetable feed for Dubai was found on the check date; the feeds catalogue below holds an older copy."
+ },
+ {
+  "title": "Energy, Water and Environment"
+ },
+ {
+  "title": "Economy, Trade and Prices"
+ },
+ {
+  "title": "Tourism and Aviation"
+ },
+ {
+  "title": "Education and Health"
+ },
+ {
+  "title": "Laws and Official Texts",
+  "intro": "Official texts. Most carry no reuse terms, so read and link them."
+ },
+ {
+  "title": "UAE Federal Sources",
+  "intro": "Federal ministries and authorities each keep an open data page with its own policy."
+ },
+ {
+  "title": "Other Emirates"
+ },
+ {
+  "title": "Gulf and International Statistics",
+  "intro": "International series that include the UAE as a country; none of them goes down to the emirate of Dubai."
+ },
+ {
+  "title": "Maps and Geodata"
+ },
+ {
+  "title": "Satellite, Terrain and Sea",
+  "intro": "Global layers that cover the UAE, with the tile or file that holds Dubai where there is one."
+ },
+ {
+  "title": "Weather and Climate"
+ },
+ {
+  "title": "Calendars, Holidays and Prayer Times"
+ },
+ {
+  "title": "Identifiers, Money and Arabic Text"
+ },
+ {
+  "title": "Developer Documentation and Agent Tools"
+ },
+ {
+  "title": "Community and Research Datasets",
+  "intro": "Copies and studies made by other people from the official sources. Check the date of each copy against the source."
+ },
+ {
+  "title": "By Taza",
+  "intro": "Our own open data and tools about Dubai, each built from the official sources above."
+ },
+ {
+  "title": "Related Lists",
+  "intro": "Lists that cover neighbouring subjects."
+ }
+]
