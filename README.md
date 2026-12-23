@@ -47,15 +47,17 @@ and tools about the city. Our own works are in the last section and marked as ou
 
 `- Name - What is in it. Reuse terms; formats; what it takes to get in; can a script read it.`
 
-- **Reuse terms** are the source's own words in short: a named licence, "terms of use" when the site only has
-  general terms, or "no reuse terms stated". The page that states them is in the `licence_url` column of the table.
-  Read it before you republish anything: this list is a guide, not legal advice.
-- **What it takes**: `no sign-up`, `part needs an account`, `free account`, `UAE PASS` (the national digital identity, for residents),
-  `free API key` or `request form`.
-- **Script-readable** means a plain HTTP request gets the data itself. **Partly** means some of it does (for example
-  the files, but not the search). **Browser only** means the site refuses scripts, draws its text in the browser or
-  keeps the data behind a login or captcha. We never try to get around any of those, and nothing here relies on an
-  undocumented address.
+**Reuse terms** are the source's own words in short: a named licence, "terms of use" when the site only has
+general terms, or "no reuse terms stated". The page that states them is in the `licence_url` column of the table.
+Read it before you republish anything: this list is a guide, not legal advice.
+
+**What it takes**: `no sign-up`, `part needs an account`, `free account`, `UAE PASS` (the national digital identity, for residents),
+`free API key` or `request form`.
+
+**Script-readable** means a plain HTTP request gets the data itself. **Partly** means some of it does (for example
+the files, but not the search). **Browser only** means the site refuses scripts, draws its text in the browser or
+keeps the data behind a login or captcha. We never try to get around any of those, and nothing here relies on an
+undocumented address.
 
 169 entries, last checked on 2026-12-23. A scheduled job tests every address each week; a person re-reads the terms.
 
@@ -297,7 +299,7 @@ Our own open data and tools about Dubai, each built from the official sources ab
 - [dubai-property-codes](https://github.com/taza-ae/dubai-property-codes) - Dubai property codes: the code lists of the Dubai Land Department files in English and Arabic, with a schema for each file. CC BY 4.0, MIT, Dubai Open Data Licence; CSV, JSON; no sign-up; script-readable.
 - [dubai-property-law-timeline](https://github.com/taza-ae/dubai-property-law-timeline) - Dubai property law timeline: property laws, decrees and resolutions since 2006, with what each one changed. CC BY 4.0, MIT; CSV, JSON; no sign-up; script-readable.
 - [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules) - Dubai property rules: purchase fees, mortgage caps, rent increases, Ejari and the Golden Visa as data, each with its official source. CC BY 4.0, MIT; CSV, JSON; no sign-up; script-readable.
-- [makani](https://github.com/taza-ae/makani) - Makani: Dubai Makani numbers to coordinates and back, offline, for JavaScript and Python. MIT; JavaScript package, Python package; no sign-up; script-readable.
+- [makani](https://github.com/taza-ae/makani) - Turns Dubai Makani numbers into coordinates and back, offline, for JavaScript and Python. MIT; JavaScript package, Python package; no sign-up; script-readable.
 - [uae-fuel-prices](https://github.com/taza-ae/uae-fuel-prices) - UAE fuel prices: petrol and diesel prices for every month since August 2015, each with its source. CC BY 4.0, MIT; CSV, JSON; no sign-up; script-readable.
 
 ## Related Lists

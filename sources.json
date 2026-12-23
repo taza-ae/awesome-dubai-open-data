@@ -3615,7 +3615,7 @@
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "package",
-  "description": "Makani: Dubai Makani numbers to coordinates and back, offline, for JavaScript and Python.",
+  "description": "Turns Dubai Makani numbers into coordinates and back, offline, for JavaScript and Python.",
   "licence": "MIT",
   "licence_url": "https://github.com/taza-ae/makani/blob/main/LICENSE",
   "formats": [
