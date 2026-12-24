@@ -8,6 +8,8 @@ an issue.
 
 > Taza. Awesome Dubai Open Data: a checked list of official and open data sources about Dubai and the UAE. https://github.com/taza-ae/awesome-dubai-open-data
 
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25604587
+
 GitHub's **Cite this repository** button gives APA and BibTeX from [`CITATION.cff`](CITATION.cff).
 
 ## How to Credit

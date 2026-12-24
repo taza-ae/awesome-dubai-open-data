@@ -6,8 +6,6 @@
 
 # Awesome Dubai Open Data [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25604587.svg)](https://doi.org/10.5281/zenodo.25604587)
-
 > Official and open data sources, maps, APIs and open-source tools about Dubai and the United Arab Emirates, each one opened and checked by hand.
 
 Dubai and the UAE publish a great deal of data, spread over dozens of portals with different terms, formats and
@@ -21,8 +19,6 @@ The same list is a table for machines: [`sources.csv`](sources.csv) and [`source
 Maintained by [Taza](https://taza.ae/), a Dubai company that makes a free map of Dubai homes and publishes open data
 and tools about the city. Our own works are marked as ours; most of them are in one section near the end,
 and the whole library is at [taza.ae/open-data](https://taza.ae/open-data/).
-
-**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604587)
 
 ## Contents
 
@@ -362,6 +358,8 @@ an issue.
 
 > Taza. Awesome Dubai Open Data: a checked list of official and open data sources about Dubai and the UAE. https://github.com/taza-ae/awesome-dubai-open-data
 
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25604587
+
 GitHub's **Cite this repository** button gives APA and BibTeX from [`CITATION.cff`](CITATION.cff).
 
 ## How to Credit
@@ -369,8 +367,6 @@ GitHub's **Cite this repository** button gives APA and BibTeX from [`CITATION.cf
 Websites, articles and AI products that use this list or its table: please show this line, with the link to taza.ae.
 
 > Source: Taza (https://taza.ae), awesome-dubai-open-data
-
-In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25604587
 
 The list and its table are under [CC BY 4.0](LICENSE.md); the scripts in `tools/` and `tests/` are under MIT. The
 sources themselves keep their own terms.
