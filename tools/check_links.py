@@ -15,7 +15,7 @@ Exit code 1 if anything is gone (or, with --strict, if an entry that is marked s
     python3 tools/check_links.py --only gone     # print only what needs fixing
     python3 tools/check_links.py --report out.md # also write a Markdown report (used by the scheduled workflow)
 
-Standard library only.
+One request a second to a site at most; an address that answers 429 is asked again after a pause. Standard library only.
 """
 import argparse
 import concurrent.futures
@@ -25,6 +25,7 @@ import re
 import socket
 import ssl
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -87,6 +88,28 @@ def fetch(url, timeout=25):
     return "blocked", last or "no answer"
 
 
+def fetch_site(urls, pause=1.0, wait=30):
+    """The addresses of one site, one after another."""
+    out = {}
+    for i, url in enumerate(urls):
+        if i:
+            time.sleep(pause)
+        out[url] = fetch(url)
+        for attempt in (1, 2):
+            if out[url][1] != "429":
+                break
+            time.sleep(wait * attempt)
+            out[url] = fetch(url)
+    return out
+
+
+def by_site(urls):
+    sites = {}
+    for u in urls:
+        sites.setdefault(urllib.parse.urlsplit(u).netloc, []).append(u)
+    return list(sites.values())
+
+
 def readme_links():
     path = os.path.join(ROOT, "README.md")
     if not os.path.exists(path):
@@ -100,7 +123,7 @@ def main():
     ap.add_argument("--only", choices=["ok", "blocked", "gone"])
     ap.add_argument("--strict", action="store_true", help="also fail when a script-readable entry is blocked")
     ap.add_argument("--report")
-    ap.add_argument("--workers", type=int, default=12)
+    ap.add_argument("--workers", type=int, default=24, help="sites at a time; a site gets one request a second")
     a = ap.parse_args()
 
     entries = json.load(open(os.path.join(ROOT, "data", "entries.json"), encoding="utf-8"))
@@ -114,7 +137,9 @@ def main():
 
     urls = sorted(wanted)
     with concurrent.futures.ThreadPoolExecutor(a.workers) as pool:
-        results = dict(zip(urls, pool.map(fetch, urls)))
+        results = {}
+        for part in pool.map(fetch_site, by_site(urls)):
+            results.update(part)
     piles = {"ok": [], "blocked": [], "gone": []}
     for u in urls:
         piles[results[u][0]].append(u)
