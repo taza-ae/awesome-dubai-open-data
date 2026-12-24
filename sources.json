@@ -3821,7 +3821,7 @@
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "tool",
-  "description": "SQL in the browser over some fifty open tables about the city, with ready questions to start from and nothing to install.",
+  "description": "SQL in the browser over 80 open tables about the city, with ready questions to start from and nothing to install.",
   "licence": "MIT; tables keep the licence of their source",
   "licence_url": "https://github.com/taza-ae/dubai-sql-explorer/blob/main/LICENSE.md",
   "formats": [
