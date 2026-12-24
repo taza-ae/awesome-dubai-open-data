@@ -14,5 +14,6 @@ version: "1.1.1"
 date-released: "2026-12-24"
 url: "https://github.com/taza-ae/awesome-dubai-open-data"
 repository-code: "https://github.com/taza-ae/awesome-dubai-open-data"
+doi: "10.5281/zenodo.25604587"
 license: CC-BY-4.0
 keywords: [Dubai, UAE, open data, statistics, API, maps, awesome list, data catalogue]
