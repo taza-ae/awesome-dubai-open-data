@@ -14,6 +14,8 @@
 - Dubai government datasets: https://data.dubai/ (Dubai Pulse and the old statistics centre site have moved there)
 - Single datasets of that portal, described: https://github.com/taza-ae/dubai-open-data-catalog
 - UAE federal datasets: https://bayanat.ae/
+- Validators, addresses, Arabic amounts, public holidays in code: the sections "Identifiers, Money and Arabic Text" and "Calendars, Holidays and Prayer Times" of the page
+- Open data and tools by Taza: https://taza.ae/open-data/
 - Rents and sale prices of homes across Dubai: https://taza.ae/dubai/
 
 ## Credit

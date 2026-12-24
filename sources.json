@@ -216,7 +216,7 @@
   "section": "Population and Society",
   "publisher": "Kontur",
   "kind": "dataset",
-  "description": "Population counts in H3 hexagons of about 400 m, a blend of GHSL, Meta, Microsoft buildings and OpenStreetMap. The UAE file kontur_population_AE_20261201.gpkg is 2 MB; earlier versions from 2022 and 2023 stay available.",
+  "description": "Population counts in H3 hexagons of about 400 m, a blend of GHSL, Meta, Microsoft buildings and OpenStreetMap. The UAE file is a GeoPackage of about 2 MB; earlier versions from 2022 and 2023 stay available.",
   "licence": "CC BY 4.0",
   "licence_url": "https://data.humdata.org/faqs/licenses",
   "formats": [
@@ -414,7 +414,7 @@
   "section": "Transport and Roads",
   "publisher": "Careem BIKE (operator of Dubai's docked bike hire)",
   "kind": "api",
-  "description": "Live feed in the GBFS 3.0 standard for Dubai's docked bike hire: station list with coordinates and capacity, live bike and dock counts, geofencing zones. station_information listed 217 stations on the check day.",
+  "description": "Live feed in the GBFS 3.0 standard for Dubai's docked bike hire: station list with coordinates and capacity, live bike and dock counts, geofencing zones.",
   "licence": "no reuse terms stated",
   "licence_url": "",
   "formats": [
@@ -436,7 +436,7 @@
   "section": "Transport and Roads",
   "publisher": "MobilityData",
   "kind": "list",
-  "description": "Catalogue of public transport and shared mobility feeds. For the UAE it holds a 2021 copy of the Dubai timetable feed and live bike-share feeds; no current official Dubai timetable feed was in it on the check date.",
+  "description": "Catalogue of public transport and shared mobility feeds. For the UAE it holds a 2021 copy of the Dubai timetable feed and live bike-share feeds; it has no current official Dubai timetable feed.",
   "licence": "per feed",
   "licence_url": "https://files.mobilitydatabase.org/feeds_v2.csv",
   "formats": [
@@ -590,7 +590,7 @@
   "section": "Energy, Water and Environment",
   "publisher": "World Bank Group (ESMAP), data by Solargis",
   "kind": "map",
-  "description": "Long-term averages of solar radiation and PV output as a web map, with a country download page for the UAE. The app returned values for central Dubai (25.2, 55.27) from data version 1.7 with layers updated on 2026-04-01.",
+  "description": "Long-term averages of solar radiation and PV output as a web map, with a country download page for the UAE. The app answers for a single point, such as central Dubai (25.2, 55.27).",
   "licence": "CC BY 4.0 with an added arbitration clause",
   "licence_url": "https://globalsolaratlas.info/support/terms-of-use",
   "formats": [
@@ -791,7 +791,7 @@
   "section": "Tourism and Aviation",
   "publisher": "OpenSky Network (non-profit association)",
   "kind": "api",
-  "description": "Crowd-sourced aircraft positions from ADS-B receivers. An anonymous call for the box around Dubai (lat 24.7-25.5, lon 54.8-55.8) returned 6 aircraft at the check time; history sits behind a research database.",
+  "description": "Crowd-sourced aircraft positions from ADS-B receivers. An anonymous call for a box around Dubai (lat 24.7-25.5, lon 54.8-55.8) returns the aircraft in the air now; history sits behind a research database.",
   "licence": "terms of use",
   "licence_url": "https://opensky-network.org/about/terms-of-use",
   "formats": [
@@ -812,7 +812,7 @@
   "section": "Tourism and Aviation",
   "publisher": "OurAirports",
   "kind": "dataset",
-  "description": "Community list of airports, heliports and airstrips with coordinates, codes and runways. The UAE file has 308 rows; Dubai International is OMDB/DXB (id 5235) and Al Maktoum International is OMDW/DWC (id 300320).",
+  "description": "Community list of airports, heliports and airstrips with coordinates, codes and runways. The UAE file has about 300 rows; Dubai International is OMDB/DXB (id 5235) and Al Maktoum International is OMDW/DWC (id 300320).",
   "licence": "public domain",
   "licence_url": "https://ourairports.com/data/",
   "formats": [
@@ -878,7 +878,7 @@
   "section": "Education and Health",
   "publisher": "Knowledge and Human Development Authority",
   "kind": "dataset",
-  "description": "Directory of Dubai's private schools (230 listed) with curriculum, location, grades, inspection ratings for 2025-2026 and a fees fact sheet for each school; sister directories cover early childhood centres, higher education and training institutes.",
+  "description": "Directory of Dubai's private schools (about 230) with curriculum, location, grades, inspection ratings for 2025-2026 and a fees fact sheet for each school; sister directories cover early childhood centres, higher education and training institutes.",
   "licence": "KHDA open data conditions",
   "licence_url": "https://web.khda.gov.ae/en/Resources/KHDA-data-statistics",
   "formats": [
@@ -1200,7 +1200,7 @@
   "section": "UAE Federal Sources",
   "publisher": "Federal Tax Authority",
   "kind": "dataset",
-  "description": "Quarterly and yearly tables on the authority's work from 2020 on: registrations, services, returns and similar counts for VAT, excise and corporate tax; 126 items with 167 files and a bulk download.",
+  "description": "Quarterly and yearly tables on the authority's work from 2020 on: registrations, services, returns and similar counts for VAT, excise and corporate tax; more than a hundred tables and a bulk download.",
   "licence": "FTA open data policy",
   "licence_url": "https://tax.gov.ae/en/open.data/opendata.policy.aspx",
   "formats": [
@@ -1223,7 +1223,7 @@
   "section": "UAE Federal Sources",
   "publisher": "Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)",
   "kind": "dataset",
-  "description": "Report files of the identity and residency authority: monthly counts of service transactions, website and device statistics and similar operational tables, about 120 files from 2022 on.",
+  "description": "Report files of the identity and residency authority: monthly counts of service transactions, website and device statistics and similar operational tables: about 120 files, the oldest from 2022.",
   "licence": "ICP open data usage policy",
   "licence_url": "https://icp.gov.ae/en/open-data/open-data-policy/",
   "formats": [
@@ -1318,7 +1318,7 @@
   "section": "UAE Federal Sources",
   "publisher": "Ministry of Human Resources and Emiratisation",
   "kind": "dataset",
-  "description": "Private-sector labour market tables: employment by economic activity and gender, skilled workforce growth, labour complaints and their resolution, and similar yearly indicators; 39 files.",
+  "description": "Private-sector labour market tables: employment by economic activity and gender, skilled workforce growth, labour complaints and their resolution, and similar yearly indicators.",
   "licence": "MOHRE open data policy",
   "licence_url": "https://www.mohre.gov.ae/en/about-us/policies-and-conditions/open-data-policy",
   "formats": [
@@ -1385,7 +1385,7 @@
   "section": "UAE Federal Sources",
   "publisher": "Federal Competitiveness and Statistics Centre (FCSC)",
   "kind": "statistics",
-  "description": "The national statistics database on the .Stat Suite: 306 dataflows covering national accounts, prices, trade, population, labour, tourism, energy, environment and more, mostly annual or quarterly series for the whole country and by emirate.",
+  "description": "The national statistics database on the .Stat Suite: about 300 dataflows covering national accounts, prices, trade, population, labour, tourism, energy, environment and more, mostly annual or quarterly series for the whole country and by emirate.",
   "licence": "FCSC terms",
   "licence_url": "https://fcsc.gov.ae/terms-and-conditions/",
   "formats": [
@@ -1409,7 +1409,7 @@
   "section": "Other Emirates",
   "publisher": "Department of Government Enablement: Abu Dhabi",
   "kind": "portal",
-  "description": "Abu Dhabi government catalogue with 3,901 datasets from emirate bodies (statistics, municipalities, transport, health, environment, TAMM services), each with publisher, update frequency and a download; includes a geospatial section and a short list of.",
+  "description": "Abu Dhabi government catalogue with some 3,900 datasets of emirate bodies (statistics, municipalities, transport, health, environment), each with publisher, update frequency and a download. It has a geospatial section.",
   "licence": "Abu Dhabi Government Open Data License",
   "licence_url": "https://data.abudhabi/opendata/terms-condition",
   "formats": [
@@ -1433,7 +1433,7 @@
   "section": "Other Emirates",
   "publisher": "Government of Ajman (the portal terms name DDA as owner)",
   "kind": "portal",
-  "description": "Open data portal of Ajman emirate with 246 datasets from its departments: municipality and planning, land and real estate (including land transactions), tourism, statistics and others, each with table, export and API views.",
+  "description": "Open data portal of Ajman emirate with some 250 datasets from its departments: municipality and planning, land and real estate (including land transactions), tourism, statistics and others, each with table, export and API views.",
   "licence": "CC BY 4.0",
   "licence_url": "https://data.ajman.ae/terms/terms-and-conditions/",
   "formats": [
@@ -1503,7 +1503,7 @@
   "section": "Other Emirates",
   "publisher": "Department of Statistics and Community Development, Sharjah",
   "kind": "portal",
-  "description": "Data explorer of Sharjah's statistics department with 177 datasets: population, education, health, prices, business licences, tourism, building and real estate sales transactions by region, traffic accidents, utilities.",
+  "description": "Data explorer of Sharjah's statistics department with some 180 datasets: population, education, health, prices, business licences, tourism, building and real estate sales transactions by region, traffic accidents, utilities.",
   "licence": "no reuse terms stated",
   "licence_url": "",
   "formats": [
@@ -1594,7 +1594,7 @@
   "section": "Gulf and International Statistics",
   "publisher": "International Labour Organization",
   "kind": "api",
-  "description": "Labour statistics by country: employment, unemployment, wages, working time. A pull of everything for the UAE since 2015 came back as a 37 MB CSV covering 513 indicators; the modelled unemployment rate series starts in 1991.",
+  "description": "Labour statistics by country: employment, unemployment, wages, working time. Everything for the UAE since 2015 is one CSV of about 40 MB with some 500 indicators; the modelled unemployment rate series starts in 1991.",
   "licence": "CC BY 4.0",
   "licence_url": "https://www.ilo.org/rights-and-permissions",
   "formats": [
@@ -1615,7 +1615,7 @@
   "section": "Gulf and International Statistics",
   "publisher": "International Monetary Fund",
   "kind": "api",
-  "description": "Yearly macro indicators with IMF projections (132 indicators listed). Real GDP growth for the UAE runs from 1980 to 2031, the last years being forecasts.",
+  "description": "Yearly macro indicators with IMF projections (more than a hundred indicators). Real GDP growth for the UAE runs from 1980 to 2031, the last years being forecasts.",
   "licence": "IMF terms: personal use, permission for systematic use",
   "licence_url": "https://www.imf.org/en/about/copyright-and-terms",
   "formats": [
@@ -1679,7 +1679,7 @@
   "section": "Gulf and International Statistics",
   "publisher": "United Nations Statistics Division",
   "kind": "api",
-  "description": "Indicator series for the Sustainable Development Goals by country; the UAE is area 784. The public API returned UAE observations for a test series and the goal list for the country.",
+  "description": "Indicator series for the Sustainable Development Goals by country; the UAE is area 784. The public API returns observations by series and country.",
   "licence": "reuse terms not found on the site",
   "licence_url": "",
   "formats": [
@@ -1759,29 +1759,6 @@
   "script_note": "Bulk CSV links are direct (…/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz); the data portal API answers location look-ups without a token but returned nothing for a data call.",
   "languages": [
    "en"
-  ],
-  "checked": "2026-12-23",
-  "ours": false
- },
- {
-  "name": "dubai-communities",
-  "url": "https://github.com/trivoslabs/dubai-communities",
-  "section": "Maps and Geodata",
-  "publisher": "Trivos Labs",
-  "kind": "package",
-  "description": "The 224 Dubai communities with official community numbers, English and Arabic names, sector digit, and centroid and bounding box derived from the boundary layer. A static snapshot of the Dubai Municipality community layer taken from data.dubai.",
-  "licence": "Apache-2.0",
-  "licence_url": "https://github.com/trivoslabs/dubai-communities/blob/main/LICENSE",
-  "formats": [
-   "npm package",
-   "JSON"
-  ],
-  "access": "nothing",
-  "script": "yes",
-  "script_note": "data/communities.json is direct on raw.githubusercontent.com.",
-  "languages": [
-   "en",
-   "ar"
   ],
   "checked": "2026-12-23",
   "ours": false
@@ -1928,7 +1905,7 @@
   "section": "Maps and Geodata",
   "publisher": "Geofabrik GmbH",
   "kind": "dataset",
-  "description": "Daily OpenStreetMap extract that holds the UAE together with Qatar, Oman, Bahrain and Kuwait (there is no UAE-only file). The PBF dated 2026-12-22 is 247 MB; shapefile and GeoPackage versions are about 490-500 MB, and yearly snapshots go back to 2014.",
+  "description": "Daily OpenStreetMap extract that holds the UAE together with Qatar, Oman, Bahrain and Kuwait (there is no UAE-only file). The PBF is about 250 MB, the shapefile and GeoPackage versions about 500 MB; yearly snapshots go back to 2014.",
   "licence": "ODbL 1.0",
   "licence_url": "https://www.openstreetmap.org/copyright",
   "formats": [
@@ -1952,7 +1929,7 @@
   "section": "Maps and Geodata",
   "publisher": "GeoNames",
   "kind": "dataset",
-  "description": "Gazetteer of place names with coordinates, feature codes and alternate names. AE.zip (345 KB, rebuilt daily) holds 8,585 UAE records, 2,256 of them in Dubai (admin1 code 03).",
+  "description": "Gazetteer of place names with coordinates, feature codes and alternate names. AE.zip, rebuilt daily, holds more than 8,000 UAE records, over 2,000 of them in Dubai (admin1 code 03).",
   "licence": "CC BY 4.0",
   "licence_url": "https://download.geonames.org/export/dump/readme.txt",
   "formats": [
@@ -1973,7 +1950,7 @@
   "section": "Maps and Geodata",
   "publisher": "Microsoft",
   "kind": "dataset",
-  "description": "Building outlines detected from satellite imagery, some with height estimates. The link file of 12 November 2026 lists region UnitedArabEmirates with 25 quadkey tiles, about 97 MB of gzipped GeoJSON lines in total.",
+  "description": "Building outlines detected from satellite imagery, some with height estimates. The link file lists region UnitedArabEmirates with some 25 quadkey tiles, about 100 MB of gzipped GeoJSON lines in total.",
   "licence": "CDLA Permissive 2.0",
   "licence_url": "https://github.com/microsoft/GlobalMLBuildingFootprints/blob/main/README.md",
   "formats": [
@@ -2018,7 +1995,7 @@
   "section": "Maps and Geodata",
   "publisher": "UN OCHA",
   "kind": "portal",
-  "description": "Country page of a catalogue of datasets from UN agencies and partners; 101 datasets were tagged United Arab Emirates on the check day, among them administrative boundaries, population grids, OSM cuts, World Bank indicator tables, daily port calls and.",
+  "description": "Country page of a catalogue run by the UN: about a hundred datasets tagged with the UAE, among them administrative boundaries, population grids, OpenStreetMap cuts, World Bank indicators and daily port calls.",
   "licence": "per dataset",
   "licence_url": "https://data.humdata.org/faqs/licenses",
   "formats": [
@@ -2135,7 +2112,7 @@
   "section": "Maps and Geodata",
   "publisher": "Overture Maps Foundation",
   "kind": "dataset",
-  "description": "Monthly global map data in GeoParquet in six themes (addresses, base, buildings, divisions, places, transportation); the files are global, so the UAE is inside them. The STAC catalogue named 2026-12-16.0 as the latest release on the check day.",
+  "description": "Monthly global map data in GeoParquet in six themes (addresses, base, buildings, divisions, places, transportation); the files are global, so the UAE is inside them. A STAC catalogue names the latest release.",
   "licence": "mixed by theme",
   "licence_url": "https://docs.overturemaps.org/attribution/",
   "formats": [
@@ -2181,7 +2158,7 @@
   "section": "Maps and Geodata",
   "publisher": "Who's On First (distribution by Geocode Earth)",
   "kind": "dataset",
-  "description": "Gazetteer of administrative places and neighbourhoods with stable ids. The UAE file has 473 neighbourhoods, 288 localities, 17 counties and 9 regions marked current.",
+  "description": "Gazetteer of administrative places and neighbourhoods with stable ids. The UAE file has some 470 neighbourhoods and 290 localities marked current.",
   "licence": "mixed by source; credit and link required",
   "licence_url": "https://github.com/whosonfirst-data/whosonfirst-data-admin-ae/blob/master/LICENSE.md",
   "formats": [
@@ -2204,7 +2181,7 @@
   "section": "Maps and Geodata",
   "publisher": "Wikimedia Foundation",
   "kind": "api",
-  "description": "SPARQL endpoint over Wikidata. A count on the check day gave 52 items that are metro stations in the UAE with coordinates; items located in Dubai (P131 = Q612) include 66 hotels, 49 bus stations and 48 schools. Dubai is Q612, the UAE is Q878.",
+  "description": "SPARQL endpoint over Wikidata. Metro stations carry coordinates; items located in Dubai (P131 = Q612) include hotels, bus stations and schools. Dubai is Q612, the UAE is Q878.",
   "licence": "CC0 1.0",
   "licence_url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
   "formats": [
@@ -2228,7 +2205,7 @@
   "section": "Satellite, Terrain and Sea",
   "publisher": "European Commission / ESA",
   "kind": "portal",
-  "description": "Official archive of Sentinel-1, -2, -3 and -5P scenes with a browser and STAC, OData and S3 access. Dubai city lies in Sentinel-2 tile 40RCN (neighbours 40RBN, 40RCP); a scene from 2026-12-23 was already listed on the check day.",
+  "description": "Official archive of Sentinel-1, -2, -3 and -5P scenes with a browser and STAC, OData and S3 access. Dubai city lies in Sentinel-2 tile 40RCN (neighbours 40RBN, 40RCP); new scenes are listed within about a day.",
   "licence": "free, full and open",
   "licence_url": "https://dataspace.copernicus.eu/terms-and-conditions",
   "formats": [
@@ -2273,7 +2250,7 @@
   "section": "Satellite, Terrain and Sea",
   "publisher": "Element 84 (data on the AWS open data registry)",
   "kind": "api",
-  "description": "STAC search over cloud-optimised Sentinel-2 files and other collections. A search of sentinel-2-l2a over Dubai (55.1,25.0,55.4,25.3) returned 3,928 scenes from 2017-01-04 to 2026-12-23.",
+  "description": "STAC search over cloud-optimised Sentinel-2 files and other collections. A search of sentinel-2-l2a over Dubai (55.1,25.0,55.4,25.3) returns thousands of scenes from January 2017 to the last few days.",
   "licence": "free, full and open",
   "licence_url": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
   "formats": [
@@ -2404,7 +2381,7 @@
   "section": "Weather and Climate",
   "publisher": "NOAA National Centers for Environmental Information",
   "kind": "dataset",
-  "description": "Daily maximum, minimum and mean temperature and rainfall at Dubai International from 1983, 15,546 daily rows. Four UAE stations are in the set (Dubai, Abu Dhabi, Al Ain, and Sharjah from 1944).",
+  "description": "Daily maximum, minimum and mean temperature and rainfall at Dubai International from 1983, more than 15,000 daily rows. Four UAE stations are in the set (Dubai, Abu Dhabi, Al Ain, and Sharjah from 1944).",
   "licence": "no reuse terms stated on the product page",
   "licence_url": "",
   "formats": [
@@ -2425,7 +2402,7 @@
   "section": "Weather and Climate",
   "publisher": "NOAA National Centers for Environmental Information",
   "kind": "dataset",
-  "description": "Hourly airport weather observations. The station list has 23 UAE stations; Dubai International is AEI0000OMDB and Al Maktoum International is AEI0000OMDW. The 2026 file for Dubai International is 9.3 MB and its last rows were from 19 December 2026.",
+  "description": "Hourly airport weather observations. The station list has 23 UAE stations; Dubai International is AEI0000OMDB and Al Maktoum International is AEI0000OMDW. There is one file a year for each station, a few days behind.",
   "licence": "no reuse terms stated on the product page",
   "licence_url": "",
   "formats": [
@@ -2446,7 +2423,7 @@
   "section": "Weather and Climate",
   "publisher": "Meteostat",
   "kind": "dataset",
-  "description": "Station weather records gathered from national services and NOAA. The bulk list has 15 UAE stations; Dubai International is station 41194 with data from 1983, and its daily file for 2026 was updated on 2026-12-21.",
+  "description": "Station weather records gathered from national services and NOAA. The bulk list has 15 UAE stations; Dubai International is station 41194 with data from 1983 and a daily file for each year.",
   "licence": "CC BY 4.0",
   "licence_url": "https://dev.meteostat.net/license",
   "formats": [
@@ -2469,7 +2446,7 @@
   "section": "Weather and Climate",
   "publisher": "NASA Langley Research Center",
   "kind": "api",
-  "description": "Solar radiation and weather values from NASA models and satellites on a coarse global grid, by point and period. A monthly call for 25.20, 55.27 returned temperature and surface solar radiation through December 2025.",
+  "description": "Solar radiation and weather values from NASA models and satellites on a coarse global grid, by point and period. A monthly call for central Dubai (25.20, 55.27) returns temperature and surface solar radiation up to the last full year.",
   "licence": "no reuse terms stated",
   "licence_url": "https://power.larc.nasa.gov/docs/referencing/",
   "formats": [
@@ -2490,7 +2467,7 @@
   "section": "Weather and Climate",
   "publisher": "Open-Meteo",
   "kind": "api",
-  "description": "Hourly and daily weather for any coordinate, taken from Copernicus weather reanalysis rather than from stations. For central Dubai the archive answered from 1940-01-01 up to the day before the check.",
+  "description": "Hourly and daily weather for any coordinate, taken from Copernicus weather reanalysis rather than from stations. For central Dubai the archive runs from 1940 to about yesterday.",
   "licence": "CC BY 4.0",
   "licence_url": "https://open-meteo.com/en/licence",
   "formats": [
@@ -2660,6 +2637,30 @@
   ],
   "checked": "2026-12-23",
   "ours": false
+ },
+ {
+  "name": "uae-holidays-announced",
+  "url": "https://github.com/taza-ae/uae-holidays-announced",
+  "section": "Calendars, Holidays and Prayer Times",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "Public holidays on the days that were officially declared since 2017, for government and private sector, next to the calendar date.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/uae-holidays-announced/blob/main/LICENSE.md",
+  "formats": [
+   "CSV",
+   "JSON",
+   "Python package",
+   "JavaScript package"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
  },
  {
   "name": "Unicode CLDR (data behind ICU), UAE locale data",
@@ -2861,6 +2862,55 @@
   "ours": false
  },
  {
+  "name": "uae-address-kit",
+  "url": "https://github.com/taza-ae/uae-address-kit",
+  "section": "Identifiers, Money and Arabic Text",
+  "publisher": "Taza",
+  "kind": "package",
+  "description": "Address forms for the UAE, where homes have no postcode: fields, labels and error texts in English and Arabic, areas and emirates, with checks.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/uae-address-kit/blob/main/LICENSE",
+  "formats": [
+   "JavaScript package",
+   "Python package",
+   "CSV",
+   "JSON"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
+  "name": "uae-arabic-amounts",
+  "url": "https://github.com/taza-ae/uae-arabic-amounts",
+  "section": "Identifiers, Money and Arabic Text",
+  "publisher": "Taza",
+  "kind": "package",
+  "description": "Writes dirham amounts out in Arabic and English words, as cheques and contracts need them, with the grammar rule behind every word and a checker.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/uae-arabic-amounts/blob/main/LICENSE-DATA.md",
+  "formats": [
+   "Python package",
+   "JavaScript package",
+   "CSV"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
   "name": "uae-validations",
   "url": "https://github.com/mmsalmanfaris/uae-validations",
   "section": "Identifiers, Money and Arabic Text",
@@ -2880,6 +2930,29 @@
   ],
   "checked": "2026-12-23",
   "ours": false
+ },
+ {
+  "name": "uae-validators",
+  "url": "https://github.com/taza-ae/uae-validators",
+  "section": "Identifiers, Money and Arabic Text",
+  "publisher": "Taza",
+  "kind": "package",
+  "description": "Checks and formats Emirates ID, tax, IBAN, phone and plate numbers in JavaScript and Python, each rule with its official source.",
+  "licence": "MIT",
+  "licence_url": "https://github.com/taza-ae/uae-validators/blob/main/LICENSE",
+  "formats": [
+   "JavaScript package",
+   "Python package"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
  },
  {
   "name": "Dualkit",
@@ -2903,6 +2976,27 @@
   ],
   "checked": "2026-12-23",
   "ours": false
+ },
+ {
+  "name": "dubai-rules-mcp",
+  "url": "https://github.com/taza-ae/dubai-rules-mcp",
+  "section": "Developer Documentation and Agent Tools",
+  "publisher": "Taza",
+  "kind": "tool",
+  "description": "MCP server that answers on property rules, fees, running costs and addresses from published tables, and names the source of every figure.",
+  "licence": "MIT",
+  "licence_url": "https://github.com/taza-ae/dubai-rules-mcp/blob/main/LICENSE",
+  "formats": [
+   "Python package"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
  },
  {
   "name": "mcp-einvoicing-ae",
@@ -3155,7 +3249,7 @@
   "licence_url": "https://www.kaggle.com/datasets/humansintheloop/semantic-segmentation-of-aerial-imagery",
   "formats": [
    "JPG",
-   "PNG",
+   "JPEG",
    "JSON"
   ],
   "access": "free account",
@@ -3232,12 +3326,34 @@
   "ours": false
  },
  {
+  "name": "dubai-air",
+  "url": "https://github.com/taza-ae/dubai-air",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "Dust, haze and fine particles by month and by day, from five open sources.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/dubai-air/blob/main/LICENSE.md",
+  "formats": [
+   "CSV",
+   "JSON"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
   "name": "dubai-area-names",
   "url": "https://github.com/taza-ae/dubai-area-names",
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "dataset",
-  "description": "Dubai area names: the official spellings of each area in English and Arabic, sent to one id.",
+  "description": "Official spellings of each Dubai area in English and Arabic, matched to one id, so that tables from different offices can be joined.",
   "licence": "CC BY 4.0, Dubai Open Data Licence",
   "licence_url": "https://github.com/taza-ae/dubai-area-names/blob/main/LICENSE.md",
   "formats": [
@@ -3259,7 +3375,7 @@
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "dataset",
-  "description": "Dubai climate at home: balcony evenings, hot nights and humidity by month since 1940.",
+  "description": "Balcony evenings, hot nights and humidity by month since 1940, computed from weather reanalysis.",
   "licence": "CC BY 4.0, MIT",
   "licence_url": "https://github.com/taza-ae/dubai-climate/blob/main/LICENSE.md",
   "formats": [
@@ -3280,7 +3396,7 @@
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "dataset",
-  "description": "Dubai's coastline: the shoreline year by year since 1984 and the land each island added.",
+  "description": "The shoreline year by year since 1984, drawn from satellite pictures, and the land each island project added.",
   "licence": "CC BY 4.0, MIT",
   "licence_url": "https://github.com/taza-ae/dubai-coastline/blob/main/LICENSE.md",
   "formats": [
@@ -3297,12 +3413,56 @@
   "ours": true
  },
  {
+  "name": "dubai-cooling-costs",
+  "url": "https://github.com/taza-ae/dubai-cooling-costs",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "What the heat adds to a home's electricity bill, month by month, as an open model with a calculator.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/dubai-cooling-costs/blob/main/LICENSE.md",
+  "formats": [
+   "CSV",
+   "JSON"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
+  "name": "dubai-from-space",
+  "url": "https://github.com/taza-ae/dubai-from-space",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "Green and built-up area of the city by year, measured from satellite data, with the method and its limits.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/dubai-from-space/blob/main/LICENSE.md",
+  "formats": [
+   "CSV",
+   "JSON"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
   "name": "dubai-growth",
   "url": "https://github.com/taza-ae/dubai-growth",
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "dataset",
-  "description": "Dubai growth: residents and building permits of every community, year by year.",
+  "description": "Residents and building permits of every community, year by year, from the official statistics.",
   "licence": "CC BY 4.0, MIT, Dubai Open Data Licence",
   "licence_url": "https://github.com/taza-ae/dubai-growth/blob/main/LICENSE.md",
   "formats": [
@@ -3323,7 +3483,7 @@
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "package",
-  "description": "Dubai home running costs: DEWA tariffs, the housing and sewerage fees, Salik and parking as data, with Python and JavaScript libraries.",
+  "description": "DEWA tariffs with the monthly fuel surcharge, housing and sewerage fees, Salik and parking as dated records, with functions that work out a bill.",
   "licence": "CC BY 4.0, MIT",
   "licence_url": "https://github.com/taza-ae/dubai-home-running-costs/blob/main/LICENSE.md",
   "formats": [
@@ -3342,12 +3502,58 @@
   "ours": true
  },
  {
+  "name": "dubai-housing-docs-bench",
+  "url": "https://github.com/taza-ae/dubai-housing-docs-bench",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "600 made-up tenancy contracts, bills and cheques in English and Arabic with the right answers, to test how well a model reads them.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/dubai-housing-docs-bench/blob/main/LICENSE-DATA.md",
+  "formats": [
+   "JPEG",
+   "JSONL"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
+  "name": "dubai-islands",
+  "url": "https://github.com/taza-ae/dubai-islands",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "Man-made islands and reclaimed shores: dates, area and outlines measured from satellite pictures, and how many there are under stated definitions.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/dubai-islands/blob/main/LICENSE.md",
+  "formats": [
+   "GeoJSON",
+   "CSV",
+   "JSON"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
   "name": "dubai-metro",
   "url": "https://github.com/taza-ae/dubai-metro",
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "dataset",
-  "description": "Dubai Metro and Tram: lines and stations as GeoJSON, every station name with its dates, monthly trips per station.",
+  "description": "Lines and stations of the Metro and the Tram as GeoJSON, every station name with the dates it was used, and monthly trips per station.",
   "licence": "CC BY 4.0, MIT, Dubai Open Data Licence",
   "licence_url": "https://github.com/taza-ae/dubai-metro/blob/main/LICENSE.md",
   "formats": [
@@ -3371,7 +3577,7 @@
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "dataset",
-  "description": "Dubai net rental yields: rental yield of apartments by area, before and after the building service charge.",
+  "description": "Rental yield of apartments by area, before and after the yearly service charge, with the method.",
   "licence": "CC BY 4.0, MIT, Dubai Open Data Licence",
   "licence_url": "https://github.com/taza-ae/dubai-net-rental-yields/blob/main/LICENSE.md",
   "formats": [
@@ -3387,12 +3593,34 @@
   "ours": true
  },
  {
+  "name": "dubai-night-lights",
+  "url": "https://github.com/taza-ae/dubai-night-lights",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "How bright the city is at night, year by year since 1992, from two satellite records.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/dubai-night-lights/blob/main/LICENSE.md",
+  "formats": [
+   "CSV",
+   "JSON"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
   "name": "dubai-official-indices",
   "url": "https://github.com/taza-ae/dubai-official-indices",
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "dataset",
-  "description": "Dubai's official price and rent indices: the published home price and rent indices in one tidy table.",
+  "description": "The home price and rent indices that official bodies publish, brought together in one tidy table.",
   "licence": "CC BY 4.0, MIT, Dubai Open Data Licence",
   "licence_url": "https://github.com/taza-ae/dubai-official-indices/blob/main/LICENSE.md",
   "formats": [
@@ -3413,7 +3641,7 @@
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "dataset",
-  "description": "Dubai open data catalogue: the datasets of the Dubai Data portal: who publishes them, what is in them, where they moved.",
+  "description": "Every dataset of the Data.Dubai portal in one table: who publishes it, what is in it, and where the old Dubai Pulse address moved.",
   "licence": "CC BY 4.0, MIT, Dubai Open Data Licence",
   "licence_url": "https://github.com/taza-ae/dubai-open-data-catalog/blob/main/LICENSE.md",
   "formats": [
@@ -3436,7 +3664,7 @@
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "docs",
-  "description": "Dubai's open property data: a field guide: where the official registers are, what their columns mean and what to watch for.",
+  "description": "A field guide to the official registers of homes, sales and rents: where each one is, what its columns mean and where the traps are.",
   "licence": "CC BY 4.0",
   "licence_url": "https://github.com/taza-ae/dubai-open-property-data/blob/main/LICENSE.md",
   "formats": [
@@ -3457,7 +3685,7 @@
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "dataset",
-  "description": "Dubai property codes: the code lists of the Dubai Land Department files in English and Arabic, with a schema for each file.",
+  "description": "The code lists behind the Dubai Land Department files in English and Arabic, with a schema for each file.",
   "licence": "CC BY 4.0, MIT, Dubai Open Data Licence",
   "licence_url": "https://github.com/taza-ae/dubai-property-codes/blob/main/LICENSE.md",
   "formats": [
@@ -3475,12 +3703,35 @@
   "ours": true
  },
  {
+  "name": "dubai-property-glossary",
+  "url": "https://github.com/taza-ae/dubai-property-glossary",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "Property and tenancy terms in English and Arabic, worded as the laws write them.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/dubai-property-glossary/blob/main/LICENSE.md",
+  "formats": [
+   "CSV",
+   "JSON"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
   "name": "dubai-property-law-timeline",
   "url": "https://github.com/taza-ae/dubai-property-law-timeline",
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "dataset",
-  "description": "Dubai property law timeline: property laws, decrees and resolutions since 2006, with what each one changed.",
+  "description": "Laws, decrees and resolutions on property and tenancy since 2006, with what each one changed.",
   "licence": "CC BY 4.0, MIT",
   "licence_url": "https://github.com/taza-ae/dubai-property-law-timeline/blob/main/LICENSE.md",
   "formats": [
@@ -3502,7 +3753,7 @@
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "dataset",
-  "description": "Dubai property rules: purchase fees, mortgage caps, rent increases, Ejari and the Golden Visa as data, each with its official source.",
+  "description": "Purchase fees, mortgage caps, rent increases, Ejari and the Golden Visa as records, each with its official source and first day in force.",
   "licence": "CC BY 4.0, MIT",
   "licence_url": "https://github.com/taza-ae/dubai-property-rules/blob/main/LICENSE.md",
   "formats": [
@@ -3519,12 +3770,102 @@
   "ours": true
  },
  {
+  "name": "dubai-salik-parkin",
+  "url": "https://github.com/taza-ae/dubai-salik-parkin",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "Toll gates with opening dates, every toll tariff since 2007 by hour, public parking zones, fees and fines, and what a commute costs in a month.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/dubai-salik-parkin/blob/main/LICENSE-DATA.md",
+  "formats": [
+   "CSV",
+   "JSON",
+   "Python package",
+   "JavaScript package"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
+  "name": "dubai-school-fees",
+  "url": "https://github.com/taza-ae/dubai-school-fees",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "What a year of private school costs in the city by curriculum, inspection rating and grade, over fourteen school years.",
+  "licence": "CC BY 4.0, MIT, Dubai Open Data Licence",
+  "licence_url": "https://github.com/taza-ae/dubai-school-fees/blob/main/LICENSE.md",
+  "formats": [
+   "CSV",
+   "JSON"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
+  "name": "dubai-sql-explorer",
+  "url": "https://github.com/taza-ae/dubai-sql-explorer",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "tool",
+  "description": "SQL in the browser over some fifty open tables about the city, with ready questions to start from and nothing to install.",
+  "licence": "MIT; tables keep the licence of their source",
+  "licence_url": "https://github.com/taza-ae/dubai-sql-explorer/blob/main/LICENSE.md",
+  "formats": [
+   "web app",
+   "Parquet"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
+  "name": "dubai-sunlight",
+  "url": "https://github.com/taza-ae/dubai-sunlight",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "Hours and strength of sun on each side of a home, month by month.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/dubai-sunlight/blob/main/LICENSE-DATA.md",
+  "formats": [
+   "CSV",
+   "JSON"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
   "name": "makani",
   "url": "https://github.com/taza-ae/makani",
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "package",
-  "description": "Turns Dubai Makani numbers into coordinates and back, offline, for JavaScript and Python.",
+  "description": "Turns ten-digit Makani building numbers into coordinates and back, offline, for JavaScript and Python.",
   "licence": "MIT",
   "licence_url": "https://github.com/taza-ae/makani/blob/main/LICENSE",
   "formats": [
@@ -3541,12 +3882,77 @@
   "ours": true
  },
  {
+  "name": "makani-qgis",
+  "url": "https://github.com/taza-ae/makani-qgis",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "tool",
+  "description": "QGIS plugin that turns a column of Makani numbers into points on a map, and points into numbers, offline.",
+  "licence": "GPL-2.0-or-later",
+  "licence_url": "https://github.com/taza-ae/makani-qgis/blob/main/LICENSE",
+  "formats": [
+   "QGIS plugin"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
+  "name": "uae-eibor",
+  "url": "https://github.com/taza-ae/uae-eibor",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "The UAE Base Rate and the interbank rate that home loans follow as tables, with a calculator of what a rate move does to a monthly payment.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/uae-eibor/blob/main/LICENSE.md",
+  "formats": [
+   "CSV",
+   "JSON"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
+  "name": "uae-emirates-property-rules",
+  "url": "https://github.com/taza-ae/uae-emirates-property-rules",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "Who may own a home, what the fees are, how much a rent may rise and what notice is due, for each of the seven emirates, with the law behind each line.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/uae-emirates-property-rules/blob/main/LICENSE.md",
+  "formats": [
+   "CSV",
+   "JSON"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
   "name": "uae-fuel-prices",
   "url": "https://github.com/taza-ae/uae-fuel-prices",
   "section": "By Taza",
   "publisher": "Taza",
   "kind": "dataset",
-  "description": "UAE fuel prices: petrol and diesel prices for every month since August 2015, each with its source.",
+  "description": "Petrol and diesel prices for every month since August 2015, each with the official announcement behind it.",
   "licence": "CC BY 4.0, MIT",
   "licence_url": "https://github.com/taza-ae/uae-fuel-prices/blob/main/LICENSE.md",
   "formats": [
@@ -3560,6 +3966,53 @@
    "en"
   ],
   "checked": "2026-12-23",
+  "ours": true
+ },
+ {
+  "name": "uae-place-names-bench",
+  "url": "https://github.com/taza-ae/uae-place-names-bench",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "A test of how well search models match UAE place names written in Arabic with the same names in English, with the scores of open models.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/uae-place-names-bench/blob/main/LICENSE-DATA.md",
+  "formats": [
+   "JSONL",
+   "CSV"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "checked": "2026-12-24",
+  "ours": true
+ },
+ {
+  "name": "uae-utility-tariffs",
+  "url": "https://github.com/taza-ae/uae-utility-tariffs",
+  "section": "By Taza",
+  "publisher": "Taza",
+  "kind": "dataset",
+  "description": "Electricity and water rates of the seven emirates side by side, slabs, fuel surcharge and VAT included, with a function that works out a bill.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/taza-ae/uae-utility-tariffs/blob/main/LICENSE.md",
+  "formats": [
+   "CSV",
+   "JSON",
+   "Python package",
+   "JavaScript package"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Files are read from the repository; no key.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-24",
   "ours": true
  },
  {

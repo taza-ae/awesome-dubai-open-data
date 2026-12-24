@@ -7,6 +7,7 @@ import re
 import subprocess
 import sys
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KINDS = {"portal", "dataset", "statistics", "api", "map", "law", "docs", "tool", "package", "list"}
@@ -17,6 +18,10 @@ LANGS = {"en", "ar"}
 PUFF = ("best", "leading", "ultimate", "amazing", "awesome", "powerful", "comprehensive", "cutting-edge",
         "world-class", "unique", "revolutionary", "seamless", "robust", "premier", "state-of-the-art", "easy",
         "simply", "largest", "biggest", "fastest", "most")
+# A description never ends on one of these: it was cut to fit the length limit.
+CUT = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "per", "the", "their", "to", "with"}
+# Counters that were true only on the day of the check.
+MOMENT = re.compile(r"check (day|date|time)|time of the check|\b20\d\d-\d\d-\d\d\b", re.I)
 LINE = re.compile(r"^- \[[^\]]+\]\(https://[^)\s]+\) - [A-Z0-9].*\.$")
 
 
@@ -76,8 +81,27 @@ class Entries(unittest.TestCase):
             self.assertLessEqual(len(d), 260, "keep the description to two short sentences")
             self.assertNotIn("  ", d)
             self.assertNotIn("\u2014", d)
+            last = re.findall(r"\w+", d)[-1].lower()
+            self.assertNotIn(last, CUT, "cut off in mid-sentence: ..." + d[-40:])
+            self.assertEqual(d.count("("), d.count(")"), "an open bracket: " + d)
             words = set(re.findall(r"[a-z-]+", d.lower()))
             self.assertEqual(words & set(PUFF), set(), d)
+
+    def test_no_figures_of_one_day(self):
+        for e in self.each():
+            self.assertNotRegex(e["description"], MOMENT)
+
+    def test_own_descriptions_say_something_new(self):
+        """Our own entries are written like the others: not the repository name again with a colon."""
+        for e in self.each():
+            if e["ours"]:
+                name = [w for w in re.findall(r"[a-z]+", e["name"].lower()) if w not in ("dubai", "uae", "the")]
+                start = re.findall(r"[a-z]+", e["description"].lower())[:len(name) + 1]
+                self.assertFalse(len(name) > 1 and set(name) <= set(start), e["description"])
+                self.assertNotIn(":", e["description"].split(" ", 3)[0] + e["description"].split(" ", 3)[1])
+
+    def test_no_area_outlines(self):
+        self.assertFalse([e["name"] for e in self.entries if "trivoslabs" in e["url"]])
 
     def test_checked_date(self):
         today = datetime.date.today()
@@ -140,14 +164,39 @@ class Readme(unittest.TestCase):
     def test_contents_match_headings(self):
         heads = [ln[3:] for ln in self.text.splitlines() if ln.startswith("## ")]
         toc = re.findall(r"^- \[([^\]]+)\]\(#", self.text, flags=re.M)
-        for t in toc:
-            self.assertIn(t, heads)
+        self.assertEqual(toc, [h for h in heads if h not in ("Contents", "Related Lists", "Contributing")])
 
     def test_table_matches(self):
         with open(os.path.join(ROOT, "sources.csv"), encoding="utf-8", newline="") as f:
             rows = list(csv.DictReader(f))
         self.assertEqual(len(rows), len(self.entries))
         self.assertEqual(sorted(r["url"] for r in rows), sorted(e["url"] for e in self.entries))
+
+
+class Checker(unittest.TestCase):
+    """tools/check_links.py must not hammer a site."""
+
+    def setUp(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import check_links
+        self.c = check_links
+
+    def test_one_queue_per_site(self):
+        got = self.c.by_site(["https://github.com/a", "https://data.dubai/", "https://github.com/b"])
+        self.assertEqual(got, [["https://github.com/a", "https://github.com/b"], ["https://data.dubai/"]])
+
+    def test_429_is_asked_again(self):
+        answers = [("blocked", "429"), ("ok", "200")]
+        with mock.patch.object(self.c, "fetch", side_effect=lambda u: answers.pop(0)), \
+                mock.patch.object(self.c.time, "sleep") as sleep:
+            self.assertEqual(self.c.fetch_site(["https://github.com/a"]), {"https://github.com/a": ("ok", "200")})
+            sleep.assert_called()
+
+    def test_pause_between_requests(self):
+        with mock.patch.object(self.c, "fetch", return_value=("ok", "200")), \
+                mock.patch.object(self.c.time, "sleep") as sleep:
+            self.c.fetch_site(["https://github.com/a", "https://github.com/b", "https://github.com/c"])
+            self.assertEqual([x.args[0] for x in sleep.call_args_list], [1.0, 1.0])
 
 
 if __name__ == "__main__":

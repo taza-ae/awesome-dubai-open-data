@@ -19,6 +19,8 @@ REPO = "https://github.com/taza-ae/awesome-dubai-open-data"
 FIELDS = ["name", "url", "section", "publisher", "kind", "description", "licence", "licence_url", "formats",
           "access", "script", "script_note", "languages", "checked", "ours"]
 
+NOT_IN_CONTENTS = ("Related Lists", "Contributing")  # the convention of awesome lists
+
 
 def load(name):
     with open(os.path.join(ROOT, "data", name), encoding="utf-8") as f:
@@ -59,9 +61,16 @@ def readme(entries, sections):
     w = out.write
     w(text("top.md") + "\n\n")
     w("## Contents\n\n")
+    for title in re.findall(r"^## (.+)$", text("where-to-start.md") + "\n" + text("how-to-read.md"), flags=re.M):
+        w("- [%s](#%s)\n" % (title, anchor(title)))
     for s in sections:
-        w("- [%s](#%s)\n" % (s["title"], anchor(s["title"])))
+        if s["title"] not in NOT_IN_CONTENTS:
+            w("- [%s](#%s)\n" % (s["title"], anchor(s["title"])))
+    for title in re.findall(r"^## (.+)$", text("bottom.md"), flags=re.M):
+        if title not in NOT_IN_CONTENTS:
+            w("- [%s](#%s)\n" % (title, anchor(title)))
     w("\n")
+    w(text("where-to-start.md") + "\n\n")
     w(text("how-to-read.md").replace("{N}", str(len(entries)))
       .replace("{CHECKED}", max(e["checked"] for e in entries)) + "\n\n")
     for s in sections:

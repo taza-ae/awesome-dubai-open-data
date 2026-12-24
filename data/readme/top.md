@@ -1,4 +1,4 @@
-<!--lint disable awesome-heading awesome-github awesome-toc double-link-->
+<!--lint disable double-link-->
 
 <p align="center">
   <a href="https://taza.ae/"><picture><source media="(prefers-color-scheme: light)" srcset="img/cover-light.jpg"><img src="img/cover-dark.jpg" alt="Awesome Dubai Open Data: official data, maps, APIs and tools for Dubai and the UAE, with licence, format and script access noted. By Taza, taza.ae." width="100%"></picture></a>
@@ -17,4 +17,5 @@ reason, so nobody has to check them twice.
 The same list is a table for machines: [`sources.csv`](sources.csv) and [`sources.json`](sources.json).
 
 Maintained by [Taza](https://taza.ae/), a Dubai company that makes a free map of Dubai homes and publishes open data
-and tools about the city. Our own works are in the last section and marked as ours.
+and tools about the city. Our own works are marked as ours; most of them are in one section near the end,
+and the whole library is at [taza.ae/open-data](https://taza.ae/open-data/).
