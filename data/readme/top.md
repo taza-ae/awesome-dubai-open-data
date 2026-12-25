@@ -16,6 +16,5 @@ reason, so nobody has to check them twice.
 
 The same list is a table for machines: [`sources.csv`](sources.csv) and [`sources.json`](sources.json).
 
-Maintained by [Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=awesome-dubai-open-data&utm_content=readme), a Dubai company that makes a free map of Dubai homes and publishes open data
-and tools about the city. Our own works are marked as ours; most of them are in one section near the end,
+Maintained by [Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=awesome-dubai-open-data&utm_content=readme): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best. Our own works are marked as ours; most of them are in one section near the end,
 and the whole library is at [taza.ae/open-data](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=awesome-dubai-open-data&utm_content=readme).
