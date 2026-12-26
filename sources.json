@@ -2752,6 +2752,27 @@
   "ours": false
  },
  {
+  "name": "laravel-uae-compliance",
+  "url": "https://github.com/AuraCube/laravel-uae-compliance",
+  "section": "Identifiers, Money and Arabic Text",
+  "publisher": "AuraCube Information Technology Services L.L.C.",
+  "kind": "package",
+  "description": "PHP and Laravel 11, 12, and 13 validation rules for 15-digit UAE Tax Registration Numbers (TRN) and 23-character AE IBANs with ISO 13616 mod-97 checks and an integer-fils 5% UAE VAT calculator.",
+  "licence": "MIT",
+  "licence_url": "https://github.com/AuraCube/laravel-uae-compliance/blob/main/LICENSE",
+  "formats": [
+   "PHP package"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Source code and Composer manifest are readable directly from GitHub without an account.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-26",
+  "ours": false
+ },
+ {
   "name": "libphonenumber, +971 metadata",
   "url": "https://github.com/google/libphonenumber",
   "section": "Identifiers, Money and Arabic Text",
@@ -2953,6 +2974,27 @@
   ],
   "checked": "2026-12-24",
   "ours": true
+ },
+ {
+  "name": "uae-vat-iban",
+  "url": "https://github.com/AuraCube/uae-vat-iban",
+  "section": "Identifiers, Money and Arabic Text",
+  "publisher": "AuraCube Information Technology Services L.L.C.",
+  "kind": "package",
+  "description": "Zero-dependency TypeScript and JavaScript library validating 15-digit UAE TRNs, 23-character AE IBANs with ISO 13616 mod-97 checksums and UAE Central Bank code lookup, and 5% UAE VAT arithmetic in integer fils.",
+  "licence": "MIT",
+  "licence_url": "https://github.com/AuraCube/uae-vat-iban/blob/main/LICENSE",
+  "formats": [
+   "JavaScript package"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Source files and test suite are readable directly from GitHub without an account.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-26",
+  "ours": false
  },
  {
   "name": "Dualkit",
@@ -3302,6 +3344,29 @@
    "en"
   ],
   "checked": "2026-12-23",
+  "ours": false
+ },
+ {
+  "name": "UAE & GCC Corporate Domain Security Posture Benchmark",
+  "url": "https://github.com/AuraCube/uae-domain-security-benchmark",
+  "section": "Community and Research Datasets",
+  "publisher": "AuraCube Information Technology Services L.L.C.",
+  "kind": "dataset",
+  "description": "Anonymized aggregate dataset (N=36 across six sectors, December 2026) measuring passive public DNS SPF, DMARC, CAA, MX, and HTTPS TLS 1.3 adoption across major UAE and GCC corporate domains, alongside a zero-dependency Node.js passive domain checker CLI.",
+  "licence": "CC BY 4.0, MIT",
+  "licence_url": "https://github.com/AuraCube/uae-domain-security-benchmark/blob/main/LICENSE",
+  "formats": [
+   "CSV",
+   "JSON",
+   "JavaScript package"
+  ],
+  "access": "nothing",
+  "script": "yes",
+  "script_note": "Raw JSON, CSV, and CLI source files are readable directly from GitHub without an account.",
+  "languages": [
+   "en"
+  ],
+  "checked": "2026-12-26",
   "ours": false
  },
  {

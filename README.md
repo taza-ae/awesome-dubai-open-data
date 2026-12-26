@@ -79,7 +79,7 @@ the files, but not the search). **Browser only** means the site refuses scripts,
 keeps the data behind a login or captcha. We never try to get around any of those, and nothing here relies on an
 undocumented address.
 
-184 entries, last checked on 2026-12-24. A scheduled job tests every address each week; a person re-reads the terms.
+187 entries, last checked on 2026-12-26. A scheduled job tests every address each week; a person re-reads the terms.
 
 ## Dubai Government Portals
 
@@ -267,6 +267,7 @@ Global layers that cover the UAE, with the tile or file that holds Dubai where t
 - [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) - Python toolkit for Arabic text: cleaning, morphology, dialect identification, named entities, and character maps between Arabic script and Buckwalter, Safe Buckwalter and HSB transliteration. MIT; Python package; no sign-up; script-readable.
 - [dirham](https://github.com/pooyagolchian/dirham) - Web font, CSS and components that draw the UAE dirham sign (U+20C3) and format AED amounts, for use until system fonts carry the character. MIT; npm package, web font, SVG; no sign-up; script-readable.
 - [EmiratesKit](https://github.com/akhilpvijayan/EmiratesKit) - A .NET library that validates Emirates ID, UAE IBAN, TRN, mobile numbers and passport numbers. MIT; NuGet package; no sign-up; script-readable.
+- [laravel-uae-compliance](https://github.com/AuraCube/laravel-uae-compliance) - PHP and Laravel 11, 12, and 13 validation rules for 15-digit UAE Tax Registration Numbers (TRN) and 23-character AE IBANs with ISO 13616 mod-97 checks and an integer-fils 5% UAE VAT calculator. MIT; PHP package; no sign-up; script-readable.
 - [libphonenumber, +971 metadata](https://github.com/google/libphonenumber) - Phone number parsing and formatting library. The AE territory block covers fixed lines, mobiles (prefixes 50, 52-56, 58), toll-free 800 and 400, premium 900, shared-cost 700 and 600 numbers, with national and international formats. Apache-2.0; Java package, C++, JavaScript, XML; no sign-up; script-readable.
 - [PyArabic](https://github.com/linuxscout/pyarabic) - Python helpers for Arabic text: letter and diacritic handling, normalisation, tokenising, and numbers to Arabic words and back. GPL-3.0; Python package; no sign-up; script-readable.
 - [python-arabic-reshaper](https://github.com/mpcabd/python-arabic-reshaper) - Joins Arabic letters into their connected forms for software that does not shape Arabic text, for example when drawing Arabic labels on charts or images. MIT; Python package; no sign-up; script-readable.
@@ -276,6 +277,7 @@ Global layers that cover the UAE, with the tile or file that holds Dubai where t
 - [uae-arabic-amounts](https://github.com/taza-ae/uae-arabic-amounts) - Writes dirham amounts out in Arabic and English words, as cheques and contracts need them, with the grammar rule behind every word and a checker. By Taza. CC BY 4.0, MIT; Python package, JavaScript package, CSV; no sign-up; script-readable.
 - [uae-validations](https://github.com/mmsalmanfaris/uae-validations) - TypeScript validators for UAE formats: Emirates ID structure, phone numbers, IBAN with MOD-97 check, TRN and TIN structure, Makani, Dubai plates and AED amounts, with a list of the official sources behind each rule. MIT; npm package; no sign-up; script-readable.
 - [uae-validators](https://github.com/taza-ae/uae-validators) - Checks and formats Emirates ID, tax, IBAN, phone and plate numbers in JavaScript and Python, each rule with its official source. By Taza. MIT; JavaScript package, Python package; no sign-up; script-readable.
+- [uae-vat-iban](https://github.com/AuraCube/uae-vat-iban) - Zero-dependency TypeScript and JavaScript library validating 15-digit UAE TRNs, 23-character AE IBANs with ISO 13616 mod-97 checksums and UAE Central Bank code lookup, and 5% UAE VAT arithmetic in integer fils. MIT; JavaScript package; no sign-up; script-readable.
 
 ## Developer Documentation and Agent Tools
 
@@ -300,6 +302,7 @@ Copies and studies made by other people from the official sources. Check the dat
 - [Semantic segmentation of aerial imagery](https://www.kaggle.com/datasets/humansintheloop/semantic-segmentation-of-aerial-imagery) - 72 satellite image tiles of Dubai from MBRSC satellites with pixel masks in six classes: building, land, road, vegetation, water, unlabelled. CC0 (as declared); JPG, JPEG, JSON; free account; partly script-readable.
 - [UAE Arabic Legal Text Corpus](https://huggingface.co/datasets/University-of-Dubai/arabic-legal-text) - Corpus of Arabic legal text from the UAE prepared for text classification research. CC BY 4.0 (as declared); Parquet; no sign-up; script-readable.
 - [UAE Cybersecurity & Data Protection Regulations Registry](https://github.com/nshield-security/uae-regulations-registry) - Registry of UAE cybersecurity and data-protection mandates: law or rulebook, regulator, who it applies to, deadlines and a primary-source link for each row. CC BY 4.0; Markdown, CSV; no sign-up; script-readable.
+- [UAE & GCC Corporate Domain Security Posture Benchmark](https://github.com/AuraCube/uae-domain-security-benchmark) - Anonymized aggregate dataset (N=36 across six sectors, December 2026) measuring passive public DNS SPF, DMARC, CAA, MX, and HTTPS TLS 1.3 adoption across major UAE and GCC corporate domains, alongside a zero-dependency Node.js passive domain checker CLI. CC BY 4.0, MIT; CSV, JSON, JavaScript package; no sign-up; script-readable.
 - [Verification datasets: seasonal and diurnal performance of daily WRF forecasts over the United Arab Emirates](https://doi.org/10.5281/zenodo.3894544) - Model output and observations used to verify a year of daily weather forecasts over the UAE. CC BY 4.0; files on Zenodo; no sign-up; script-readable.
 
 ## By Taza
